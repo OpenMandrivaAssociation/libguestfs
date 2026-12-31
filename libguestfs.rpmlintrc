@@ -1,3 +1,4 @@
+setBadness("unused-rpmlintrc-filter", 0)
 addFilter("lib-package-without-%mklibname")
 addFilter("invalid-license")
 addFilter("non-coherent-filename")
